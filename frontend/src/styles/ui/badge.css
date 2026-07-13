@@ -1,0 +1,40 @@
+/* =============================================================================
+   BADGE.CSS
+   ========================================================================== */
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.7rem;
+  border-radius: var(--radius-full);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.badge-neutral {
+  background-color: var(--color-card-hover);
+  color: var(--color-text-muted);
+}
+
+.badge-primary {
+  background-color: rgba(var(--color-primary-rgb), 0.15);
+  color: var(--color-primary);
+}
+
+.badge-success {
+  background-color: rgba(52, 199, 89, 0.15);
+  color: #34c759;
+}
+
+.badge-warning {
+  background-color: rgba(255, 159, 10, 0.15);
+  color: #ff9f0a;
+}
+
+.badge-danger {
+  background-color: rgba(224, 87, 92, 0.15);
+  color: #e0575c;
+}

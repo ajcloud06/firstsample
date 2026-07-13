@@ -1,0 +1,29 @@
+{
+  "projectId": "c6549cdb-ccde-40f9-a4fd-433c3bb770cc",
+  "shape": "package",
+  "pkg": "booking-platform-frontend",
+  "globalName": "AJCloudUI",
+  "entry": "frontend/.design-sync-entry.mjs",
+  "tsconfig": "jsconfig.json",
+  "cssEntry": "src/styles/theme.css",
+  "extraFonts": ".design-sync-fonts.css",
+  "provider": {
+    "component": "ThemeProvider"
+  },
+  "componentSrcMap": {
+    "Badge": "src/components/ui/Badge.jsx",
+    "Button": "src/components/ui/Button.jsx",
+    "Calendar": "src/components/ui/Calendar.jsx",
+    "Card": "src/components/ui/Card.jsx",
+    "ThemeToggle": "src/components/ui/ThemeToggle.jsx",
+    "Toast": "src/components/ui/Toast.jsx"
+  },
+  "dtsPropsFor": {
+    "Badge": "variant?: 'neutral' | 'primary' | 'success' | 'warning' | 'danger';\nclassName?: string;\nchildren?: React.ReactNode;",
+    "Button": "variant?: 'primary' | 'secondary' | 'ghost';\nsize?: 'sm' | 'md' | 'lg';\nasChild?: boolean;\nclassName?: string;\nchildren?: React.ReactNode;\nonClick?: () => void;\ndisabled?: boolean;\ntype?: 'button' | 'submit' | 'reset';",
+    "Calendar": "value?: Date | null;\nonChange: (date: Date) => void;\nrangeStart?: Date | null;\nrangeEnd?: Date | null;\nisDateUnavailable?: (date: Date) => boolean;",
+    "Card": "interactive?: boolean;\nglass?: boolean;\nclassName?: string;\nchildren?: React.ReactNode;",
+    "ThemeToggle": "",
+    "Toast": "message: string;\nvariant?: 'success' | 'neutral';\nonClose: () => void;\nduration?: number;"
+  }
+}

@@ -1,0 +1,111 @@
+/* =============================================================================
+   THEME.CSS — Design Tokens
+   ========================================================================== */
+
+:root {
+  /* DARK THEME (default) */
+  --color-background: #0b0a08;
+  --color-background-rgb: 11, 10, 8;
+
+  --color-card: #17150f;
+  --color-card-rgb: 23, 21, 15;
+  --color-card-hover: #1e1b17;
+
+  --color-primary: #d4af37;
+  --color-primary-rgb: 212, 175, 55;
+  --color-primary-hover: #c29a2e;
+
+  --color-accent: #0f6b5c;
+  --color-accent-rgb: 15, 107, 92;
+
+  --color-accent-secondary: #b87333;
+  --color-accent-secondary-rgb: 184, 115, 51;
+
+  --color-text-primary: #f5f1e7;
+  --color-text-primary-rgb: 245, 241, 231;
+  --color-text-muted: #a39c8f;
+  --color-text-faint: #756e62;
+
+  --color-border: rgba(var(--color-text-primary-rgb), 0.08);
+  --color-border-hover: rgba(var(--color-text-primary-rgb), 0.16);
+
+  --gradient-primary: linear-gradient(135deg, var(--color-primary), var(--color-primary-hover));
+  --gradient-glow: radial-gradient(circle, rgba(var(--color-primary-rgb), 0.28) 0%, rgba(var(--color-primary-rgb), 0) 70%);
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --text-6xl: 3.75rem;
+  --text-7xl: 4.5rem;
+
+  --leading-tight: 1.1;
+  --leading-normal: 1.6;
+
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+  --space-4xl: 8rem;
+
+  --container-max-width: 1280px;
+  --container-padding: clamp(1rem, 4vw, 3rem);
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 2rem;
+  --radius-full: 9999px;
+
+  --shadow-soft: 0 8px 30px rgba(0, 0, 0, 0.35);
+  --shadow-glow: 0 0 40px rgba(var(--color-primary-rgb), 0.25);
+  --shadow-glow-accent: 0 0 40px rgba(var(--color-accent-rgb), 0.25);
+
+  --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 150ms;
+  --duration-base: 300ms;
+  --duration-slow: 600ms;
+
+  --z-background: 0;
+  --z-content: 10;
+  --z-navbar: 50;
+  --z-mobile-menu: 60;
+  --z-modal: 100;
+}
+
+[data-theme='light'] {
+  --color-background: #faf8f3;
+  --color-background-rgb: 250, 248, 243;
+
+  --color-card: #ffffff;
+  --color-card-rgb: 255, 255, 255;
+  --color-card-hover: #f2efe7;
+
+  --color-primary: #b8912f;
+  --color-primary-rgb: 184, 145, 47;
+  --color-primary-hover: #a47f29;
+
+  --color-accent: #0b5b4e;
+  --color-accent-rgb: 11, 91, 78;
+
+  --color-accent-secondary: #9c5f2e;
+  --color-accent-secondary-rgb: 156, 95, 46;
+
+  --color-text-primary: #17150f;
+  --color-text-primary-rgb: 23, 21, 15;
+  --color-text-muted: #6b6459;
+  --color-text-faint: #948c7e;
+
+  --shadow-soft: 0 8px 30px rgba(23, 21, 15, 0.12);
+}

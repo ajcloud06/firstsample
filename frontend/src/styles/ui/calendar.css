@@ -1,0 +1,103 @@
+/* =============================================================================
+   CALENDAR.CSS
+   ========================================================================== */
+
+.calendar {
+  max-width: 320px;
+}
+
+.calendar__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-sm);
+}
+
+.calendar__title {
+  font-weight: 700;
+  font-size: var(--text-sm);
+}
+
+.calendar__nav {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: transparent;
+  color: var(--color-text-muted);
+  transition: all var(--duration-fast) var(--ease-smooth);
+}
+
+.calendar__nav:hover {
+  border-color: var(--color-border-hover);
+  color: var(--color-text-primary);
+}
+
+.calendar__weekdays,
+.calendar__grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.25rem;
+}
+
+.calendar__weekday {
+  text-align: center;
+  font-size: var(--text-xs);
+  color: var(--color-text-faint);
+  padding-bottom: 0.35rem;
+}
+
+.calendar__day {
+  aspect-ratio: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--color-text-primary);
+  font-size: var(--text-sm);
+  transition: all var(--duration-fast) var(--ease-smooth);
+}
+
+.calendar__day--blank {
+  visibility: hidden;
+}
+
+.calendar__day:not(:disabled):hover {
+  border-color: var(--color-border-hover);
+  background-color: var(--color-card-hover);
+}
+
+.calendar__day:disabled {
+  color: var(--color-text-faint);
+  cursor: not-allowed;
+}
+
+.calendar__day--today {
+  border-color: var(--color-border-hover);
+}
+
+.calendar__day--selected,
+.calendar__day--selected:not(:disabled):hover {
+  background: var(--gradient-primary);
+  border-color: transparent;
+  color: var(--color-background);
+  font-weight: 700;
+}
+
+.calendar__day--in-range,
+.calendar__day--in-range:not(:disabled):hover {
+  background-color: rgba(var(--color-primary-rgb), 0.18);
+  border-color: transparent;
+  border-radius: 0;
+}
+
+.calendar__day--closed {
+  background-color: rgba(224, 87, 92, 0.08);
+  color: rgba(224, 87, 92, 0.55);
+  text-decoration: line-through;
+}

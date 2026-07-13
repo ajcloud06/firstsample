@@ -1,0 +1,89 @@
+/* =============================================================================
+   CLIENT-HOME.CSS
+   ========================================================================== */
+
+.client-home__nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-lg);
+}
+
+.client-home__nav-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: var(--text-lg);
+  color: var(--color-text-primary);
+}
+
+.client-home__nav-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.client-home__nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: none;
+  border: none;
+  font-family: inherit;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text-muted);
+  transition: color var(--duration-fast) var(--ease-smooth);
+}
+
+.client-home__nav-link:hover {
+  color: var(--color-primary);
+}
+
+.appt-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.appt-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.appt-card__service {
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+}
+
+.appt-card__meta {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.appt-card__staff {
+  color: var(--color-text-faint);
+}
+
+.appt-card__side {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+}
+
+.appt-card__actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.appt-reschedule {
+  margin-top: 0.5rem;
+}

@@ -1,0 +1,96 @@
+/* =============================================================================
+   BASE.CSS — Resets & Global Element Styles
+   -----------------------------------------------------------------------------
+   Loaded after theme.css and Tailwind. Contains only true global concerns:
+   resets, scrollbar styling, selection color, and reduced-motion handling.
+   No section-specific or component-specific rules belong here.
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  line-height: var(--leading-normal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-serif);
+}
+
+/* Utility for short, direct tagline/subtitle copy on client-facing pages —
+   an italic serif treatment matching the hero subtext, applied selectively
+   via className rather than baked into shared component CSS (some of that
+   CSS, like .auth-card__subtitle, is also used by barber-only pages). */
+.subtitle-fancy {
+  font-family: var(--font-serif);
+  font-style: italic;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+::selection {
+  background-color: var(--color-primary);
+  color: var(--color-text-primary);
+}
+
+/* Custom scrollbar — subtle, matches dark theme */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-card-hover);
+  border-radius: var(--radius-full);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-border-hover);
+}
+
+/* Respect users who have reduced motion enabled at the OS level.
+   Individual Framer Motion components also check this via
+   usePrefersReducedMotion, but this is the CSS-level fallback
+   for anything not wrapped in a motion component. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

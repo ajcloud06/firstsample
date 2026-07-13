@@ -1,0 +1,57 @@
+/* =============================================================================
+   CARD.CSS
+   -----------------------------------------------------------------------------
+   Base surface styling reused by Features, ServicesPreview, and Testimonials.
+   Section-specific internal layout (icon placement, quote formatting, etc.)
+   stays in that section's own CSS file — this only covers the shared shell.
+   ========================================================================== */
+
+.card {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  transition:
+    transform var(--duration-base) var(--ease-smooth),
+    border-color var(--duration-base) var(--ease-smooth),
+    box-shadow var(--duration-base) var(--ease-smooth),
+    background-color var(--duration-base) var(--ease-smooth);
+}
+
+/* Interactive cards (Features, Services) lift and glow on hover.
+   Testimonial cards opt out of this via .card-static since they sit
+   inside a carousel and shouldn't shift under the cursor. */
+.card-interactive:hover {
+  transform: translateY(-6px);
+  border-color: var(--color-border-hover);
+  background-color: var(--color-card-hover);
+  box-shadow: var(--shadow-soft);
+}
+
+.card-static {
+  cursor: default;
+}
+
+/* Optional glass effect for cards floating over the animated hero background */
+.card-glass {
+  background-color: rgba(var(--color-card-rgb), 0.6);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--color-border);
+}
+
+/* Single-select picker cards (booking flow: barber/service/date choices). */
+.card-selectable {
+  cursor: pointer;
+  text-align: left;
+}
+
+.card-selectable:hover {
+  border-color: var(--color-border-hover);
+  background-color: var(--color-card-hover);
+}
+
+.card-selectable.card--selected {
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-glow);
+}
